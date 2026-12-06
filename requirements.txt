@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy
+pillow
+opencv-python
+scikit-learn
+matplotlib
+gradio==6.33.0
+pytest
+requests

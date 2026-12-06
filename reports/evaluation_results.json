@@ -1,0 +1,14 @@
+{
+  "in_domain": {
+    "num_samples": 3000,
+    "accuracy": 0.872,
+    "precision": 0.8214285714285714,
+    "recall": 0.9506666666666667,
+    "f1": 0.8813349814585909,
+    "roc_auc": 0.9509288888888888
+  },
+  "ood": {
+    "skipped": true,
+    "reason": "No images found in data/ood_test/cat/ or data/ood_test/dog/"
+  }
+}

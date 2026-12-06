@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+models/*
+!models/best_model.pt
+.pytest_cache/
